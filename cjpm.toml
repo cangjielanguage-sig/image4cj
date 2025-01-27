@@ -1,0 +1,14 @@
+[dependencies]
+
+[package]
+  cjc-version = "0.58.3"
+  compile-option = ""
+  description = "仓颉图片库"
+  link-option = ""
+  name = "image4cj"
+  output-type = "static"
+  src-dir = "src"
+  target-dir = ""
+  version = "0.0.1"
+  package-configuration = {}
+  scripts = {}

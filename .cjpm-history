@@ -1,0 +1,259 @@
+{
+  "resolves": [
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\bmp",
+      "packageName": "image/bmp",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\color",
+      "packageName": "image/color",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\color\\palette",
+      "packageName": "image/color.palette",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [
+        "image/color"
+      ],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\internals\\model",
+      "packageName": "image/internals.model",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [
+        "image/color"
+      ],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\image",
+      "packageName": "image/image",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [
+        "image/color",
+        "image/internals.model"
+      ],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\internals\\imageutil",
+      "packageName": "image/internals.imageutil",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [
+        "image/image",
+        "image/internals.model"
+      ],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\gif\\lzw",
+      "packageName": "image/gif.lzw",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [
+        "image/internals.imageutil"
+      ],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\png\\zlib",
+      "packageName": "image/png.zlib",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [
+        "image/image",
+        "image/internals.imageutil"
+      ],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\resizer",
+      "packageName": "image/resizer",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [
+        "image/color",
+        "image/image",
+        "image/internals.imageutil",
+        "image/internals.model"
+      ],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\drawer",
+      "packageName": "image/drawer",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [
+        "image/color",
+        "image/image",
+        "image/internals.imageutil",
+        "image/internals.model",
+        "image/resizer"
+      ],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\gif",
+      "packageName": "image/gif",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [
+        "image/color",
+        "image/color.palette",
+        "image/drawer",
+        "image/gif.lzw",
+        "image/image",
+        "image/internals.imageutil",
+        "image/internals.model"
+      ],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\jpeg",
+      "packageName": "image/jpeg",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [
+        "image/color",
+        "image/drawer",
+        "image/image",
+        "image/internals.imageutil",
+        "image/internals.model"
+      ],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    },
+    {
+      "name": "image",
+      "packagePath": "D:\\Changeden\\cangjie\\cangjie-lib\\image\\src\\png",
+      "packageName": "image/png",
+      "build_dir": "build",
+      "isMacroPackage": false,
+      "output_type": "static",
+      "command_option": "",
+      "condition_option": {},
+      "link_option": "",
+      "requires": [
+        "image/color",
+        "image/drawer",
+        "image/image",
+        "image/internals.imageutil",
+        "image/internals.model",
+        "image/png.zlib"
+      ],
+      "package_requires": {},
+      "foreign_requires": {},
+      "cross_compile_configuration": {},
+      "isTestPkg": false
+    }
+  ]
+}

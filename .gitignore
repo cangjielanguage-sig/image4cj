@@ -1,0 +1,14 @@
+/.vscode
+/bin
+/build
+/module-resolve.json
+/.idea
+test_jpeg
+/ci_test/
+/ci_lib/
+*.gcda
+*.gcno
+*.bc
+/output
+/target
+/.cache

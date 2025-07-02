@@ -1,7 +1,7 @@
 [dependencies]
 
 [package]
-  cjc-version = "0.58.3"
+  cjc-version = "1.0.0"
   compile-option = ""
   description = "仓颉图片库"
   link-option = ""
@@ -9,6 +9,6 @@
   output-type = "static"
   src-dir = "src"
   target-dir = ""
-  version = "0.0.1"
+  version = "0.0.6"
   package-configuration = {}
   scripts = {}

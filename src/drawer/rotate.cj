@@ -26,7 +26,7 @@ public func rotate(src: ImageI, rotateAngle: Int64): ImageI {
     let hW = Float64(sW) * 0.5
     let hH = Float64(sH) * 0.5
 
-    let angle = Float64(rotateAngle) * Float64.PI / 180.0
+    let angle = Float64(rotateAngle) * Float64.getPI() / 180.0
     let sinv = sin(angle)
     let cosv = cos(angle)
 
@@ -42,7 +42,7 @@ public func rotate(src: ImageI, rotateAngle: Int64): ImageI {
 
     let halfWidth = Float64(maxWidth) * 0.5
     let halfHeight = Float64(maxHeight) * 0.5
-    let subAngle = Float64(360 - rotateAngle % 360) * Float64.PI / 180.0
+    let subAngle = Float64(360 - rotateAngle % 360) * Float64.getPI() / 180.0
     let sinR = sin(subAngle)
     let cosR = cos(subAngle)
 
